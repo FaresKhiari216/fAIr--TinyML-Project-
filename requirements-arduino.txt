@@ -1,0 +1,5 @@
+mediapipe==0.10.32
+numpy
+scikit-learn
+pyserial
+huggingface_hub

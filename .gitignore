@@ -4,3 +4,4 @@ gesture_recognizer.task
 gesture_events.jsonl
 vosk-model-small-en-us-0.15/
 vosk-model-small-en-us-0.15.zip
+data/
