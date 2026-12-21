@@ -1,0 +1,2 @@
+-r ../requirements-arduino.txt
+pygame==2.6.1
